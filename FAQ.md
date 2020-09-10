@@ -52,7 +52,7 @@ Sur le long terme pourquoi pas (intégration discord ?). Historique des événem
 
 github LFS
 
-* **Des logiciels/framework a utilisé de préférences ? **quelles versions**.
+* **Des logiciels/framework a utilisé de préférences ? quelles versions**.
 
 github et ses fonctionnalités.
 Unity 2020.1.4f1
