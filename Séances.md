@@ -1,5 +1,6 @@
 # Séances du 10.09.2020 (?h)
 Présent : Nathan, Etienne
+
 **Prévu**
 * Discussion du cahier des charges (modification)
 
