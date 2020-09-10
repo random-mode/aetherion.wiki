@@ -5,6 +5,7 @@ Présent : Nathan, Etienne
 * Discussion du cahier des charges (modification)
 
 **Effectué**
+
 ---
 
 # Séances du 05.09.2020 (3h)
