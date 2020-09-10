@@ -28,3 +28,5 @@ Présent : Nathan, Etienne
             * Ajouter les plugins
         * Mettre au propre les informations de la scéance et les mettre sur le Wiki
         * Commencer la séparation des tâches
+
+---
