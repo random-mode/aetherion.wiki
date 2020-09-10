@@ -27,7 +27,3 @@
 * Google (pour la connexion et le téléchargement des parties sur YouTube)
 * Facebook (pour la connexion)
 * Diverses banques de ressources libres de droits (pour la création des campagnes personnalisées)
-
-## Modèle économique
-
-Application gratuite avec possibilité de souscrire un abonnement pour soutenir le projet. Avec l'abonnement, des petits bonus supplémentaires sont disponibles comme un icône de profil doré par exemple. Il y a une boutique permettant d'acheter des campagnes ou de vendre les campagnes qu'on a créé.
