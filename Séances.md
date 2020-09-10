@@ -1,3 +1,6 @@
+
+---
+
 # Séances du 05.09.2020 (3h)
 Présent : Nathan, Etienne
 
@@ -28,5 +31,3 @@ Présent : Nathan, Etienne
             * Ajouter les plugins
         * Mettre au propre les informations de la scéance et les mettre sur le Wiki
         * Commencer la séparation des tâches
-
----
