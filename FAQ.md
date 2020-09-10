@@ -39,20 +39,20 @@ Affichage de notes et événements pour le maître du jeu. Qui est invisible aux
     - DLC (éditeur de personnage)
     - Equipement de départ (à définir)
 
-* Comment gagner / perdre ?
+* **Comment gagner / perdre** ?
 
 mj décide de l'impacte de la partie. 
 
-* Chat textuel / vocal ?
+* **Chat textuel / vocal** ?
 
 Sur le long terme pourquoi pas (intégration discord ?). Historique des événements de la partie.
 (Twitch intéraction)
 
-* Système de partage du jeu / code
+* **Système de partage du jeu / code**
 
 github LFS
 
-* Des logiciels/framework a utilisé de préférences ? Se mettre d'accord sur les versions.
+* **Des logiciels/framework a utilisé de préférences ? **quelles versions**.
 
 github et ses fonctionnalités.
 Unity 2020.1.4f1
