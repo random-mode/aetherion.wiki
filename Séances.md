@@ -7,6 +7,9 @@ Présent : Nathan, Etienne
 * Discussion sur la répartition des tâches
 
 **Effectué**
+* Présentation des tâches
+* Présentations du planning
+* Invitations sur [monday.com](https://random-mode.monday.com/boards/739574252)
 
 **A faire**
 
