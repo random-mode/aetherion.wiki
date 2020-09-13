@@ -14,6 +14,7 @@ Présent : Nathan, Etienne
 **A faire**
 * Etienne
    * Finir le Cahier des charges
+   * Regarder le planning. Avis sur des tâches/points chauds.
 * Nathan
    * Commencer la recherche multijoueurs / tests
 
