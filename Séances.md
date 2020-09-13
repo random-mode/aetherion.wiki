@@ -1,10 +1,21 @@
-# Séances du 10.09.2020 (?h)
+# Séances du 10.09.2020 (2h)
 Présent : Nathan, Etienne
 
 **Prévu**
 * Discussion du cahier des charges (modification)
+* Mise au point de la suite du projet
 
 **Effectué**
+* Modification/réduction du cahier des charges pour avoir un MVP possible dans les temps
+* Nouvelles directives pour les tâches à effectuer
+
+**A faire**
+* Etienne:
+    * Mettre les informations spécifications, cahier des charges sur le github wiki
+    * Informations sur UIelements
+* Nathan:
+    * Séparation du projet en tâches et Gantt
+    * Mise en place du github avec projet Unity
 
 ---
 
