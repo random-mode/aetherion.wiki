@@ -12,6 +12,10 @@ Présent : Nathan, Etienne
 * Invitations sur [monday.com](https://random-mode.monday.com/boards/739574252)
 
 **A faire**
+* Etienne
+   * Finir le Cahier des charges
+* Nathan
+   * Commencer la recherche multijoueurs / tests
 
 ---
 # Séances du 10.09.2020 (2h)
