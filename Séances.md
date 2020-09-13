@@ -8,8 +8,8 @@ Présent : Nathan, Etienne
 
 **Effectué**
 * Présentation des tâches
-* Présentations du planning
-* Invitations sur [monday.com](https://random-mode.monday.com/boards/739574252)
+* Présentation du planning
+* Invitation sur [monday.com](https://random-mode.monday.com/boards/739574252)
 
 **A faire**
 * Etienne
