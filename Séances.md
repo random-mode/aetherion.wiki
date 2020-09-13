@@ -1,3 +1,16 @@
+# Séances du 13.09.2020 (?h)
+Présent : Nathan, Etienne
+
+**Prévu**
+* Revenir sur le cahier des charges modifié
+* Discussion sur le planning
+* Discussion sur la répartition des tâches
+
+**Effectué**
+
+**A faire**
+
+---
 # Séances du 10.09.2020 (2h)
 Présent : Nathan, Etienne
 
