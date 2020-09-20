@@ -1,4 +1,4 @@
-# Séances du 20.09.2020 (?h)
+# Séances du 20.09.2020 (1h)
 Présent : Nathan, Etienne
 
 **Prévu**
