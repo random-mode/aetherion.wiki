@@ -1,3 +1,24 @@
+# Séances du 20.09.2020 (?h)
+Présent : Nathan, Etienne
+
+**Prévu**
+* Revenir sur le cahier des charges modifié
+
+**Effectué**
+* Discussion sur cahier des charges et mockup
+* Serveur a utilisé (DigitalOcean)
+* Suite des tâches pour le développement
+
+**A faire**
+* Etienne
+   * Finir le cahier des charges avec mockup
+   * Mettre sur le wiki
+* Nathan
+   * Mettre une image sur monday.com
+   * Recherche serveur Unity
+   * Recherche grille
+---
+
 # Séances du 13.09.2020 (1h)
 Présent : Nathan, Etienne
 
