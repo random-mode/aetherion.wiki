@@ -1,6 +1,4 @@
 # Unity - [Jeu de rôle] - Aetherion
-## Table des matières
-[TOC]
 ## Cahier des charges
 ### Objectifs
 #### Résumé
